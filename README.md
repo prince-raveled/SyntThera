@@ -10,6 +10,8 @@ a control arm to measure the species gap.
 
 TEJAS 2026 AI Innovation Challenge · SASTRA Deemed University · SDG 9 · AI for Drug Discovery & Personalized Medicine
 
+🏆 **3rd place out of 140+ teams** at TEJAS 2026 (22–23 October 2026), the AI hackathon run by SASTRA Deemed University with Temenos.
+
 **Website:** open `website/index.html` in a browser (self-contained, works offline).
 
 ## Layout
