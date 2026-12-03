@@ -12,7 +12,9 @@ TEJAS 2026 AI Innovation Challenge · SASTRA Deemed University · SDG 9 · AI fo
 
 🏆 **3rd place out of 140+ teams** at TEJAS 2026 (22–23 October 2026), the AI hackathon run by SASTRA Deemed University with Temenos.
 
-**Website:** open `website/index.html` in a browser (self-contained, works offline).
+**Live:** [syntheratejas.netlify.app](https://syntheratejas.netlify.app) · **Pitch deck:** [`presentation/TEJAS019_SynThera_Finale.pdf`](presentation/TEJAS019_SynThera_Finale.pdf) · **Backend, explained:** [`docs/SynThera_backend_explained.pdf`](docs/SynThera_backend_explained.pdf)
+
+The website also works offline: open `website/index.html` in a browser (self-contained).
 
 ## Layout
 
